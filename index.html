@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Task Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar (Flexbox) -->
+
+    <header>
+        <div class="logo">TaskFlow</div>
+
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#todo">To-Do</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+
+    <section id="home" class="hero">
+
+        <h1>Smart Task Management System</h1>
+
+        <p>
+                Stay organized, manage your daily activities, and boost productivity with a simple and responsive task management platform.
+
+        </p>
+
+    </section>
+
+    <!-- Features Section (CSS Grid) -->
+
+    <section id="features" class="features">
+
+        <div class="card">
+            <h2>Task Organization</h2>
+            <p>Manage and organize your daily tasks efficiently in one place.</p>
+        </div>
+
+        <div class="card">
+            <h2>Responsive Design</h2>
+            <p>Optimized for desktop, tablet, and mobile devices to provide a seamless experience.</p>
+        </div>
+
+        <div class="card">
+            <h2>Smart Validation</h2>
+            <p>Ensures accurate user input through real-time form validation and error checking.
+</p>
+            
+        </div>
+
+    </section>
+
+    <!-- To Do List -->
+
+    <section id="todo" class="todo-section">
+
+        <h2>Task Dashboard</h2>
+
+        <div class="todo-box">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Add a new task..."            >
+
+            <button onclick="addTask()">
+                Add Task
+            </button>
+
+        </div>
+
+        <ul id="taskList"></ul>
+
+    </section>
+
+    <!-- Contact Form -->
+
+    <section id="contact" class="contact">
+
+        <h2>Get In Touch</h2>
+
+        <form id="contactForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter Your Full Name"
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter Your Email Address"            >
+
+            <textarea
+                id="message"
+                placeholder="Write Your Message Here"
+            ></textarea>
+
+            <button type="submit">
+                Submit Message
+            </button>
+
+        </form>
+
+        <p id="error"></p>
+
+    </section>
+
+    <footer>
+        <p>
+          © 2026 Saloni Saini | Smart Task Management System
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
